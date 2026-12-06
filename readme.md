@@ -144,3 +144,7 @@ _Copyright © 2024 - BTK Akademi & Bahattin Yunus_
 _Tüm Hakları Saklıdır._
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
